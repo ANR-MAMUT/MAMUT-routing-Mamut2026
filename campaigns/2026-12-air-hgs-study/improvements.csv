@@ -1,0 +1,2 @@
+metric,name,n,previous_cost,previous_num_routes,previous_authors,cost,num_routes,change_pct,method,arm,seed,time_limit_s,campaign,phase,runs_at_this_cost,runs_priced
+fastest,mamut-madrid-n586-k18-par,586,81850.762,18,Adrien Pichon (Anzury),81846.311,18,-0.0054,air-hgs-no-decomposition,hgs,1,1406.4,air-hgs-lkh3-check,laptop,1,28

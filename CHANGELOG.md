@@ -9,6 +9,24 @@ validated solution.
 
 ### Changed
 
+- **One more BKS from the AIR-HGS study** (2026-12-18):
+  `mamut-madrid-n586-k18-par`, `fastest`, 81 850.762 → 81 846.311 s
+  (−0.005 %, 18 routes). The solution comes from a one-seed check of the
+  study on a laptop (2026-12-09, `2.4 n` seconds per run), which set LKH-3
+  beside the study's two solvers on six instances of this family; it was
+  found by the study's hybrid genetic search without route decomposition, and
+  replaces a solution of the same study (pull request #5). For this
+  submission every solution file of the study on a published instance was
+  priced again under edition `r1` with mamut-routing-lib 0.13.0
+  (`binary64-exact-v1`): 4 179 solutions over 257 instance–metric pairs, all
+  feasible, the 30 instances above n = 1000 included (their matrices were
+  rebuilt from the road graphs and checked against their pins). One is
+  strictly better at the collection's three-decimal precision. On 30 other
+  instances the study holds a different solution with the stored cost at
+  three decimals, whose exact binary64 sum is lower by 10⁻¹⁴ to 10⁻¹¹; these
+  are not submitted. The before/after row is
+  `campaigns/2026-12-air-hgs-study/improvements.csv`.
+
 - **BKS contribution from the AIR-HGS study** (pull request #5, 2026-11-23):
   169 `MonoCost` BKS replaced by strictly better validated solutions, 48
   `euclidean`, 61 `shortest` and 60 `fastest`, on 70 bases from n = 138 to
