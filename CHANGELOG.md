@@ -9,7 +9,7 @@ validated solution.
 
 ### Changed
 
-- **One more BKS from the AIR-HGS study** (2026-12-18):
+- **One more BKS from the AIR-HGS study** (pull request #6, 2026-12-18):
   `mamut-madrid-n586-k18-par`, `fastest`, 81 850.762 → 81 846.311 s
   (−0.005 %, 18 routes). The solution comes from a one-seed check of the
   study on a laptop (2026-12-09, `2.4 n` seconds per run), which set LKH-3
