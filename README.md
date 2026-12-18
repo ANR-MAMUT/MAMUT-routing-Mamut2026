@@ -217,7 +217,9 @@ each against its pin, so the reproducibility is verified rather than asserted.
   replaced solutions were campaign 3's, 27 of them on the asymmetric road
   metrics, where campaign 3 had PyVRP alone. The before/after table is
   `campaigns/2026-11-air-hgs-study/improvements.csv`, and each BKS records
-  the configuration, seed and time limit of its run.
+  the configuration, seed and time limit of its run. A later one-seed check
+  of the same study (December 2026, `2.4 n` seconds on a laptop) lowered
+  `madrid-n586` `fastest` by a further 4.451 s (−0.005 %).
 
   A first result from the experiment the family exists for: **solving on true
   road distances costs 36 % more than solving the same customers under the
