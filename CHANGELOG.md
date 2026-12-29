@@ -9,6 +9,8 @@ validated solution.
 
 ### Changed
 
+- **6 static MonoCost improvements by Yihao WANG (6 CVRP)** (2026-12-29). Refined existing assignments from `9df8f842f084` using capacity-constrained route exchanges and local search. The original credits are preserved in each record. All candidates passed the Python reference backend of mamut-routing-lib 0.13.0 and a separate exact rational replay.
+
 - **One more BKS from the AIR-HGS study** (pull request #6, 2026-12-18):
   `mamut-madrid-n586-k18-par`, `fastest`, 81 850.762 → 81 846.311 s
   (−0.005 %, 18 routes). The solution comes from a one-seed check of the
