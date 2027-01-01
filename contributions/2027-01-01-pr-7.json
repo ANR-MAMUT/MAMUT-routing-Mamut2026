@@ -1,0 +1,92 @@
+{
+  "submission": "https://github.com/ANR-MAMUT/MAMUT-routing-Mamut2026/pull/7",
+  "submitted_at": "2026-12-29T20:08:07Z",
+  "contributor": "Yihao WANG",
+  "previous_commit": "9df8f842f084da047740141f40fb5835ac814435",
+  "checker": "mamut-routing-lib 0.13.0",
+  "solutions": [
+    {
+      "path": "CVRP/euclidean/hanoi/n=850/mamut-hanoi-n850-k101-par/mamut-hanoi-n850-k101-par.bks.MonoCost.json",
+      "previous": 5423760.547,
+      "accepted": 5423760.457,
+      "old_routes": 101,
+      "routes": 101,
+      "unchanged": 99,
+      "previous_authors": "Florian Rascoussier (0nyr) and Adrien Pichon (Anzury)",
+      "previous_sha256": "52014c4013e5d77a6862eafb95859535d2dfcffa7241ce91e44c2de01faac306",
+      "accepted_sha256": "c553ab4e09d0479a02b67c3ce08c006b95d13e8466c603d547f80d5f9b57aa31",
+      "manifest_sha256": "67d20140dd7b221e67764d17af3545ce51011fc040351c565c716b75826b4475",
+      "submission_sha256": "704e5c4d6b885a5f4eb876315f403006c81d82b0f81af4f1d5a9c2fbae0fec63"
+    },
+    {
+      "path": "CVRP/euclidean/sofia/n=977/mamut-sofia-n977-k111-poi/mamut-sofia-n977-k111-poi.bks.MonoCost.json",
+      "previous": 5437870.207,
+      "accepted": 5437861.139,
+      "old_routes": 112,
+      "routes": 112,
+      "unchanged": 108,
+      "previous_authors": "Florian Rascoussier (0nyr) and Adrien Pichon (Anzury)",
+      "previous_sha256": "01ecceb055deea5ba9b7bbaf82a0eceba0a71abe72e682e30e428e5cdae7eae0",
+      "accepted_sha256": "100aeb0079463f8056c6b286ef13ff42e727cd4b63b632a3616ee238a58e685b",
+      "manifest_sha256": "f86139c8699c2cde03dcc1b7834b25aa622c268a871eb2d66f58147e58c9f365",
+      "submission_sha256": "60d6e9f2f64c590882e86477a9cebd72b19951ac92b22b961b34228d6d281b45"
+    },
+    {
+      "path": "CVRP/fastest/copenhagen/n=739/mamut-copenhagen-n739-k203-hyb/mamut-copenhagen-n739-k203-hyb.bks.MonoCost.json",
+      "previous": 480997.205,
+      "accepted": 480997.204,
+      "old_routes": 206,
+      "routes": 206,
+      "unchanged": 204,
+      "previous_authors": "Adrien Pichon (Anzury)",
+      "previous_sha256": "ffb7db2c82582118ae8cc75e97a30e4121fe2ca216078d6186696fd9d2bdfbd5",
+      "accepted_sha256": "a8396bff61898d9fc88339e4445f458e0ca3315b8c4e54462698d52a909d364e",
+      "manifest_sha256": "621467c118d16592fce9e59955668856edf6abb511fe1b076f5042a74190cedd",
+      "submission_sha256": "a2565703357e6c57225606d16248feebad8799c468bcb47d0a80daddb9966ccb"
+    },
+    {
+      "path": "CVRP/fastest/hanoi/n=850/mamut-hanoi-n850-k101-par/mamut-hanoi-n850-k101-par.bks.MonoCost.json",
+      "previous": 352035.018,
+      "accepted": 352024.951,
+      "old_routes": 102,
+      "routes": 102,
+      "unchanged": 97,
+      "previous_authors": "Adrien Pichon (Anzury)",
+      "previous_sha256": "ed309715e73ecb2b4561bc7c8cd7c60cafcd751a215ff1deaf8d180f1b73283d",
+      "accepted_sha256": "8637aca3090c9a45f19015380f26c35c298566a29dfd764e3d57430742720eda",
+      "manifest_sha256": "95f6563eb94171f09cb8c8c7b378bb90cd81d24a7ca1a285dd85ffea7bb5245f",
+      "submission_sha256": "2a2d09dcce73f01de90ff26ecaa99fb0b1398319b6a04cd56cfbcb257cfe1776"
+    },
+    {
+      "path": "CVRP/fastest/montpellier/n=870/mamut-montpellier-n870-k105-hyb/mamut-montpellier-n870-k105-hyb.bks.MonoCost.json",
+      "previous": 194759.505,
+      "accepted": 194759.504,
+      "old_routes": 106,
+      "routes": 106,
+      "unchanged": 104,
+      "previous_authors": "Adrien Pichon (Anzury)",
+      "previous_sha256": "c8f9d173892b8fbff5357bc612fe3999f9c57a25190dd295495ae30fc9e5ea2d",
+      "accepted_sha256": "2c69cea363891ab29a1a448eed864ab839b59b30d0080e893de67f20851b7162",
+      "manifest_sha256": "a2f6ba6a8c502f480c81ff5a5a8d2aad73e70f9ef1b1819757d30d60cd62dd1e",
+      "submission_sha256": "84b3bc47fcb736b660925f0e4fbc8b9c60e6878f616895214d7a28da9fe85118"
+    },
+    {
+      "path": "CVRP/fastest/toulouse/n=689/mamut-toulouse-n689-k129-poi/mamut-toulouse-n689-k129-poi.bks.MonoCost.json",
+      "previous": 349375.95,
+      "accepted": 349375.949,
+      "old_routes": 129,
+      "routes": 129,
+      "unchanged": 127,
+      "previous_authors": "Adrien Pichon (Anzury)",
+      "previous_sha256": "c0d2f42ad76d10e1a9830708a8f26c013ba2601deee4c6814d0053705c551a34",
+      "accepted_sha256": "909b980cfacb342d3372d0da687c3c143c49d1e73dd1d3b7eae20bc42b20771e",
+      "manifest_sha256": "46ad3cc4982875597fa06db079928f7ccb4d77d9fd2bce3af5f07399e4d05e9f",
+      "submission_sha256": "6c79c70b33d93762b6165f025ebde910146675724f710f2f42f47f3fc42612e6"
+    }
+  ],
+  "submission_commit": "b4e93e96454fffe99fb0ad6cd9ffbd5637040863",
+  "backends": [
+    "native",
+    "python"
+  ]
+}

@@ -39,7 +39,6 @@
         [328, 341, 271, 110, 254, 274, 82, 69, 39, 726, 376, 103],
         [329, 361, 202, 370, 331, 48, 325, 116, 639, 51],
         [332, 845, 589, 698, 787, 12, 572, 34, 785, 354],
-        [336, 312, 514, 580],
         [340, 60, 144, 525, 518, 417, 139, 405, 860, 581, 866, 355, 252, 136, 29],
         [344, 426, 372, 192, 247],
         [357, 373, 315, 400, 182, 134, 35, 14, 78, 231],
@@ -75,7 +74,6 @@
         [579, 680, 593, 543, 564, 850, 847, 456, 452, 389, 123],
         [592, 165, 447, 724, 551, 777],
         [604, 461, 275, 157, 601, 597, 154, 522],
-        [608, 716, 706, 497, 494, 450, 856],
         [615, 308],
         [622, 66, 335, 257, 413],
         [638, 455, 292, 700, 736, 780, 395, 523, 227, 276, 205],
@@ -87,9 +85,11 @@
         [673, 795, 702, 241],
         [689, 365, 75, 226, 122, 8, 833, 574, 837, 119, 818],
         [705, 688, 309, 440, 613, 766, 674, 682],
+        [706, 497, 494, 450, 856],
         [708, 399, 273, 249, 531, 609, 477, 550, 481, 506],
         [709, 647, 575, 563, 476, 64, 776, 745, 735, 469, 272],
         [713, 761, 565, 655, 679, 582, 691, 734, 471, 621],
+        [716, 608, 336, 312, 514, 580],
         [717, 813, 199, 31],
         [731, 393, 404, 269, 73, 410, 70, 342, 236, 421, 106],
         [742, 470, 842, 678, 547, 178, 549, 401],
@@ -108,47 +108,38 @@
         [858, 628, 820, 281],
         [869, 546, 822, 744, 859, 660]
     ],
-    "cost": 194759.505,
+    "cost": 194759.504,
     "metadata": {
-        "method": "air-hgs",
-        "arm": "air_km",
-        "configuration": "route decomposition on, routes grouped by k-means on coordinates",
-        "seed": 2,
-        "time_limit_s": 2088.0,
-        "wall_time": 2088.208,
-        "cpu_time_s": 3995.7,
-        "solver_version": {
-            "binary_sha256": "46a5ff3b736d49d26fe3962825793ca5c1b755cc19cc2e19592aae71b9b20181",
-            "campaign_tree_git": "09dd00360de3e4b6b44d64b61220d6efea8f760e"
-        },
-        "campaign": "air-hgs-campaign-e",
-        "phase": "stage-1/M-road",
-        "host": "Common KVM processor",
-        "date": "2026-10-23T23:18:43",
-        "authors": "Adrien Pichon (Anzury)",
-        "validated_cost": 194759.505,
+        "method": "Capacity-constrained cyclic exchanges of route segments with directed route reordering.",
+        "previous_authors": "Adrien Pichon (Anzury)",
+        "source": "Refinement of Mamut2026 at 9df8f842f084da047740141f40fb5835ac814435. Kept 104 incumbent routes and produced 2 changed routes.",
+        "contribution": "new routes",
+        "submitted_by": "Yihao WANG",
+        "authors": "Yihao WANG",
+        "validated_cost": 194759.504,
         "validated_num_routes": 106,
         "standard": {
             "profile": "binary64-exact-v1",
             "objective": "MonoCost",
             "num_routes": 106,
-            "routes_sha256": "18e256e8ae71abae0d219e00dd3192547cd96f058cd51f27bd6540f62ca1dba9",
+            "routes_sha256": "752f139dff6a2ebc4d3ff89c08443eee7738401ca3c3d2ff601ef0d77e482508",
             "authoritative_cost": {
-                "numerator": "3508475336579449022299",
+                "numerator": "3508475318565050515291",
                 "denominator": "18014398509481984"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
-                "backend": "cpp-dyadic-prepared",
-                "implementation_sha256": "93280715da2a0e48789e5e4b3caef287f5214a05e5344e6416c52bc32d38c1d3",
-                "runtime": "CPython 3.12.12",
+                "backend": "python-fraction",
+                "implementation_sha256": "1875a43d8c77098cefe99f5757161b26df028b05f17e883c66fc7244ceb6c5e0",
+                "runtime": "CPython 3.14.6",
                 "verification_status": "incumbent-verified"
             },
             "specification": "mamut-routing/0.1",
             "benchmark_revision": "r1",
             "manifest_sha256": "a2f6ba6a8c502f480c81ff5a5a8d2aad73e70f9ef1b1819757d30d60cd62dd1e"
-        }
+        },
+        "date": "2026-12-29T19:57:23"
     },
     "objective_function": "MonoCost"
 }
